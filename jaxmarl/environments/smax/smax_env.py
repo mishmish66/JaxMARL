@@ -96,6 +96,13 @@ MAP_NAME_TO_SCENARIO = {
     "smacv2_5_units": Scenario(jnp.zeros((10,), dtype=jnp.uint8), 5, 5, True, True),
     "smacv2_10_units": Scenario(jnp.zeros((20,), dtype=jnp.uint8), 10, 10, True, True),
     "smacv2_20_units": Scenario(jnp.zeros((40,), dtype=jnp.uint8), 20, 20, True, True),
+    "5s_vs_9z": Scenario(
+        jnp.array([2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 3, 3, 3], dtype=jnp.uint8),
+        5,
+        9,
+        False,
+        False,
+    ),
 }
 
 
